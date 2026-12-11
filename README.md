@@ -1,10 +1,10 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080000,25:3d0000,55:8b0000,80:c41e1e,100:ff1744&height=360&section=header&text=swez&fontSize=92&fontColor=ffffff&fontAlignY=38&desc=full%20stack%20%C2%B7%20Rzesz%C3%B3w&descSize=21&descAlignY=60&descAlign=55&animation=twinkling&stroke=00000000"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080000,25:3d0000,55:8b0000,80:c41e1e,100:ff1744&height=380&section=header&text=swez&fontSize=96&fontColor=ffffff&fontAlignY=30&desc=full%20stack&descSize=28&descAlignY=52&descAlign=55&animation=twinkling&stroke=00000000"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,100:5c0000&height=70&section=header&text=he%20%2F%20him%20%C2%B7%20code%20%26%20caffeine&fontSize=17&fontColor=ffcdd2&fontAlignY=45&animation=blinking&stroke=00000000"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0000,100:5c0000&height=64&section=header&text=he%20%2F%20him%20%C2%B7%20claude&fontSize=18&fontColor=ffcdd2&fontAlignY=45&animation=blinking&stroke=00000000"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=600&color=FF1744&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=88&lines=web%20%2B%20APIs%20that+don%27t+fold;AI+%2F+cloud+%2F+DevOps+on+the+side;Bikini+Bottom+by+day%2C+git+by+night" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=600&color=FF1744&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=80&lines=web%20%2B%20APIs%20that+don%27t+fold;AI+%2F+cloud+%2F+DevOps+on+the+side;Bikini+Bottom+by+day%2C+git+by+night" alt="typing"/>
 
 <br/>
 
@@ -27,7 +27,7 @@ Lubię trudne bugi i czyste commity. Uczę się **AI**, **clouda** i **DevOps**,
 name     = swez
 handle   = swezxd
 pronouns = he/him
-city     = Rzeszów
+based    = claude
 employer = Bikini Bottom Sp. z o.o.
 vibes    = curious dev, messy git history, clean prod
 ```
@@ -38,48 +38,37 @@ vibes    = curious dev, messy git history, clean prod
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,cpp,react&theme=dark&perline=7"/>
-
-<img src="https://skillicons.dev/icons?i=nextjs,nodejs,express,django,fastapi,tailwind,bootstrap&theme=dark&perline=7"/>
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,linux,git,github,vscode&theme=dark&perline=8"/>
+<img src="https://img.shields.io/badge/HTML5-8B0000?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-A30D0D?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-B71C1C?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-CC0E0E?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-C62828?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-7F0000?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/daily_driver-FF1744?style=for-the-badge&labelColor=1a0000"/>
-<img src="https://img.shields.io/badge/TypeScript-ff2d55?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-DC143C?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node-8B0000?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120000,100:120000&height=52&section=header&text=%E2%96%8C%20activity%20%E2%96%90&fontSize=22&fontColor=ff5252&fontAlignY=48&animation=fadeIn&stroke=ff1744"/>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=swezxd&bg_color=0a0000&color=ff1744&line=ff5252&point=ff8a80&area=true&hide_border=true&height=300&custom_title=commit%20pulse&ring=ff2d55"/>
+<img src="https://img.shields.io/badge/Next.js-9B1111?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-5C0000?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-6E0B0B?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-4A0000?style=for-the-badge&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-E53935?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
 <br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=swezxd&show_icons=true&theme=transparent&hide_border=true&bg_color=0a0000&title_color=FF1744&icon_color=FF5252&text_color=ffd6d6&border_radius=14&rank_icon=github&include_all_commits=true"/>
-
-<img height="175" src="https://streak-stats.demolab.com?user=swezxd&theme=transparent&hide_border=true&background=0A0000&stroke=FF1744&ring=FF2D55&fire=FF6B6B&currStreakLabel=FF5252&sideNums=ffd6d6&sideLabels=ff8a80&dates=8b4545&border_radius=14"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swezxd&layout=donut-vertical&theme=transparent&hide_border=true&bg_color=0a0000&title_color=FF1744&text_color=ffd6d6&border_radius=14&langs_count=8"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=swezxd&theme=onedark&no-frame=false&no-bg=false&column=4&margin-w=12&margin-h=12&title=MultiPlatforms"/>
+<img src="https://img.shields.io/badge/Tailwind-991B1B?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-8B1A1A?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-B22222?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-7A0C0C?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-C0392B?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-A52A2A?style=for-the-badge&logo=docker&logoColor=white"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=swezxd&theme=2077"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=swezxd&theme=2077"/>
-
-<br/>
-
-<img src="https://github-profile-3d-contrib.vercel.app/demo/render?username=swezxd&theme=autumn"/>
+<img src="https://img.shields.io/badge/Linux-6B0F0F?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-FF1744?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-8B0000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-C41E3A?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
 </div>
 
@@ -98,12 +87,4 @@ vibes    = curious dev, messy git history, clean prod
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:050000,40:3d0000,100:8b0000&height=160&section=footer&fontSize=0&animation=fadeIn&stroke=00000000"/>
-
-<div align="center">
-
-<!-- snake — odkomentuj po workflow:
-<img src="https://raw.githubusercontent.com/swezxd/swezxd/output/github-snake.svg" alt="snake"/>
--->
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:050000,40:3d0000,100:8b0000&height=140&section=footer&fontSize=0&animation=fadeIn&stroke=00000000"/>
