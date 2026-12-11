@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=600&color=FF1744&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=80&lines=web%20%2B%20APIs%20that+don%27t+fold;AI+%2F+cloud+%2F+DevOps+on+the+side;Bikini+Bottom+by+day%2C+git+by+night" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=600&color=FF1744&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=80&lines=pc%20%26%20mobile%20%C2%B7%20cheats%20%26%20bots;web%20%2B%20APIs%20that+don%27t+fold;AI+%2F+cloud+%2F+DevOps" alt="typing"/>
 
 <br/>
 
@@ -16,11 +16,12 @@
 
 <div align="left">
 
-**swez** · `swezxd`  
-Dzień: **Sp. z o.o. Bikini Bottom**. Wieczór: repo, które *powinno* działać za pierwszym razem.
+**swez** · `swezxd`
 
-Piszę rzeczy, które da się czytać po roku — UI bez „startupowej” szarości, backend bez dramatu przy pierwszym loadzie.  
-Lubię trudne bugi i czyste commity. Uczę się **AI**, **clouda** i **DevOps**, bo „kiedyś” to za słabe powód.
+I write code you can still read a year later — UIs that skip generic startup gray, backends that don't panic on first load.  
+I like nasty bugs and clean commits. Picking up **AI**, **cloud**, and **DevOps** because “someday” isn't a plan.
+
+**What I build:** PC & mobile software, game cheats, automation bots, and whatever needs to ship fast and stay maintainable.
 
 ```ini
 [profile]
@@ -28,7 +29,7 @@ name     = swez
 handle   = swezxd
 pronouns = he/him
 based    = claude
-employer = Bikini Bottom Sp. z o.o.
+focus    = pc/mobile, cheats, bots, automation, full stack
 vibes    = curious dev, messy git history, clean prod
 ```
 
