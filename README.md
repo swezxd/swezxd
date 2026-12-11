@@ -1,118 +1,100 @@
 <div align="center">
 
-# 👋 Hi, I'm Swez
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,8B0000,DC143C,B22222,1a0000&height=220&section=header&text=swez&fontSize=78&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=he%2Fhim%20%C2%B7%20Rzesz%C3%B3w&descSize=17&descAlignY=58&descAlign=55"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Python+%7C+JavaScript+%7C+React;Always+learning+new+technologies;Welcome+to+my+GitHub!" />
+### 👋 Hi, I'm Swez
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=DC143C&center=true&vCenter=true&width=560&lines=Always+learning+new+technologies;Modern+web+%26+backend;AI+%C2%B7+Cloud+%C2%B7+DevOps" alt="Typing SVG"/>
+
+<img src="https://komarev.com/ghpvc/?username=swezxd&label=profile%20views&color=dc143c&style=for-the-badge" alt="profile views"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🚀 about me
 
-- 💻 Passionate about building modern web applications
-- 🌱 Currently learning **AI, Cloud & DevOps**
-- ⚡ I enjoy solving real-world problems with code
-- 🎯 Goal: Build software that people actually love to use
-- ☕ Coffee + Music + Code = Perfect day
+- 📱 Passionate about building **modern web applications**
+- 🌱 Currently learning **AI**, **Cloud** & **DevOps**
+- ⚡ I enjoy solving **real-world problems** with code
+- 🎯 Goal: build software that people **actually love to use**
+- ☕ Coffee + music + code = perfect day
 
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nextjs,nodejs,express,django,fastapi,html,css,tailwind,bootstrap,mysql,postgres,mongodb,docker,linux,git,github,vscode&perline=7" />
-
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+```yaml
+name:     swez
+handle:   swezxd
+pronouns: he/him
+work:     Sp. z o.o. Bikini Bottom
+location: Rzeszów, Poland
+bio:      Curious developer with a passion for building modern applications
+          and exploring new technologies. I enjoy solving challenging problems
+          and writing.
+```
 
 ---
 
-## 🔥 GitHub Streak
+## 🛠️ tech stack
 
-<p align="center">
+<div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,cpp&theme=dark&perline=6" alt="core"/>
 
-</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,fastapi&theme=dark&perline=6" alt="frameworks"/>
 
----
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,postgres,mongodb,prisma,docker&theme=dark&perline=6" alt="data devops"/>
 
-## 📈 Contribution Graph
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode&theme=dark&perline=6" alt="tools"/>
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
-
-</p>
+</div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📊 github
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=10&row=2&column=4"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=swezxd&show_icons=true&theme=date_night&hide_border=true&bg_color=0d1117&title_color=DC143C&icon_color=FF4D4D&text_color=c9d1d9&border_radius=12&include_all_commits=true&count_private=false" alt="GitHub stats"/>
 
-</p>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=swezxd&theme=date_night&hide_border=true&background=0D1117&stroke=DC143C&ring=DC143C&fire=FF6B6B&currStreakLabel=DC143C&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=12" alt="GitHub streak"/>
 
----
+<br/>
 
-## 🐍 Contribution Snake
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swezxd&layout=compact&theme=date_night&hide_border=true&bg_color=0d1117&title_color=DC143C&text_color=c9d1d9&border_radius=12&langs_count=10" alt="Top languages"/>
 
-<p align="center">
+<br/>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://github-profile-trophy.vercel.app/?username=swezxd&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="Trophies"/>
 
-</p>
-
----
-
-## 📂 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🚀 Project One | Modern Full Stack application |
-| 🤖 AI Project | Artificial Intelligence project |
-| 🌐 Portfolio | Personal website |
-| 📱 Mobile App | Cross-platform application |
+</div>
 
 ---
 
-## 🌍 Connect with me
+## 🔗 connect
 
-<p align="center">
+<div align="center">
 
-<a href="https://github.com/realcolor">
-<img src="https://skillicons.dev/icons?i=github"/>
+<a href="https://fakecrime.bio/swezz">
+<img src="https://img.shields.io/badge/fakecrime.bio-swezz-DC143C?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="fakecrime.bio"/>
 </a>
 
-<a href="mailto:echodev67@email.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<a href="https://x.com/85ysiu">
+<img src="https://img.shields.io/badge/X-@85ysiu-B22222?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
 
-</p>
+<a href="https://github.com/swezxd">
+<img src="https://img.shields.io/badge/GitHub-swezxd-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,8B0000,DC143C,B22222,1a0000&height=100&section=footer&fontSize=0"/>
 
-### ⭐ Thanks for visiting my profile!
-
-*"Code. Learn. Build. Repeat."*
+<!-- Po snake.yml + run workflow:
+<img src="https://raw.githubusercontent.com/swezxd/swezxd/output/github-snake.svg" alt="Contribution snake"/>
+-->
 
 </div>
